@@ -1,0 +1,11 @@
+# Python 缓存（必须忽略）
+__pycache__/
+*.pyc
+*.pyo
+
+# 编辑器个人配置（忽略掉）
+.vscode/
+.idea/
+
+# 【核心】敏感配置文件（必须忽略！！！）
+config.py
